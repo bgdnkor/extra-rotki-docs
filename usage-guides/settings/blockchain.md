@@ -136,6 +136,8 @@ The node's weight (percentage) shows how likely it is to be used. You can turn n
 
 In this menu you can also edit, delete or add more nodes.
 
+If you need another Ethereum mainnet node, you can compare RPC providers in [Chain.Love](https://eth.chain.love/toolbox/apis). Copy the HTTPS endpoint from the provider, then add it under **RPC Nodes** and check that its status changes to `CONNECTED`. A connected node can return balances even if your transaction indexer is unavailable.
+
 ![Add an EVM node](/images/usage-guides/settings/blockchain/nodes_management_addition.webp)
 
 ### Local Nodes
